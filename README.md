@@ -1,5 +1,7 @@
 # Review Paper dan GitHub: Deteksi Berita Hoaks dari Data Teks
 
+> **Catatan:** ini hanya contoh. Topik PlantVillage sudah dibahas di materi, jadi **jangan dipakai** untuk tugas Anda. Pilih permasalahan dan referensi Anda sendiri.
+
 **Nama:** Debby Mustika Waty  
 **NPM:** 1052600010  
 **Mata kuliah:** Implementasi AI – Pertemuan 11
@@ -55,9 +57,10 @@ Mendeteksi berita palsu jauh lebih sulit daripada sekadar klasifikasi teks biasa
 
 <img width="2517" height="860" alt="image" src="https://github.com/user-attachments/assets/34b17f0a-ecec-438f-9d02-d3b03ecbf69b" />
 
+*(Di sini mahasiswa menempelkan screenshot hasil, misalnya grafik akurasi atau contoh prediksi.)*
 
 Contoh jika error:
-> Muncul `FileNotFoundError` saat membaca file `train.tsv`. Saya memastikan file dataset dari repositori sudah diunggah ke sesi Google Colab (atau di-clone dengan `!git clone https://github.com/tfs4/liar_dataset.git`), lalu memperbaiki *path* file sebelum menjalankan ulang sel.
+> Muncul `ModuleNotFoundError: No module named 'tensorflow_datasets'`. Saya menambahkan sel `!pip install tensorflow-datasets`, lalu menjalankan ulang notebook dari atas. Setelah itu notebook berjalan.
 
 ## 9. Sumber
 
