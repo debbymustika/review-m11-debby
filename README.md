@@ -2,6 +2,8 @@
 
 > **Catatan:** ini hanya contoh. Topik PlantVillage sudah dibahas di materi, jadi **jangan dipakai** untuk tugas Anda. Pilih permasalahan dan referensi Anda sendiri.
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](LINK_NOTEBOOK_GOOGLE_COLAB_ANDA)
+
 **Nama:** Debby Mustika Waty  
 **NPM:** 1052600010  
 **Mata kuliah:** Implementasi AI – Pertemuan 11
