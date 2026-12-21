@@ -53,7 +53,8 @@ Mendeteksi berita palsu jauh lebih sulit daripada sekadar klasifikasi teks biasa
 
 **Notebook yang dicoba:** notebook klasifikasi teks dataset LIAR menggunakan Python (TensorFlow/Keras atau Scikit-Learn) di Google Colab.
 
-*(Tempelkan screenshot hasil uji coba Anda di sini, misalnya grafik akurasi/loss atau contoh output prediksi.)*
+<img width="2517" height="860" alt="image" src="https://github.com/user-attachments/assets/34b17f0a-ecec-438f-9d02-d3b03ecbf69b" />
+
 
 Contoh jika error:
 > Muncul `FileNotFoundError` saat membaca file `train.tsv`. Saya memastikan file dataset dari repositori sudah diunggah ke sesi Google Colab (atau di-clone dengan `!git clone https://github.com/tfs4/liar_dataset.git`), lalu memperbaiki *path* file sebelum menjalankan ulang sel.
