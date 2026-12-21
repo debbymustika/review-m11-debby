@@ -1,7 +1,7 @@
 # Review Paper dan GitHub: Deteksi Berita Hoaks dari Data Teks
 
 **Nama:** Debby Mustika Waty  
-**NPM:** (Isi NPM Anda)  
+**NPM:** 1052600010  
 **Mata kuliah:** Implementasi AI – Pertemuan 11
 
 ---
