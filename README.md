@@ -2,7 +2,7 @@
 
 > **Catatan:** ini hanya contoh. Topik PlantVillage sudah dibahas di materi, jadi **jangan dipakai** untuk tugas Anda. Pilih permasalahan dan referensi Anda sendiri.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](LINK_NOTEBOOK_GOOGLE_COLAB_ANDA)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/debbymustika/review-m11-debby/blob/main/analise_sentimento_ok.ipynb)
 
 **Nama:** Debby Mustika Waty  
 **NPM:** 1052600010  
